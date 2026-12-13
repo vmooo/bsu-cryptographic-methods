@@ -1,0 +1,10 @@
+mode,error_source,bit_index,message_length,differing_bytes,affected_blocks,first_affected_block,last_affected_block,resync_block
+ECB,ciphertext,139,80,16,1,1,1,2
+CBC,ciphertext,139,80,17,2,1,2,3
+CBC,iv,42,80,1,1,0,0,1
+CFB,ciphertext,139,80,17,2,1,2,3
+CFB,iv,42,80,16,1,0,0,1
+OFB,ciphertext,139,80,1,1,1,1,2
+OFB,iv,42,80,80,5,0,4,-1
+CTR,ciphertext,139,80,1,1,1,1,2
+CTR,iv,42,80,80,5,0,4,-1

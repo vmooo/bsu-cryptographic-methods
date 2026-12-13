@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold">Ciphertext / IV error propagation: differing plaintext bytes</text>
+<line x1="80" y1="420" x2="870" y2="420" stroke="#333" stroke-width="1.5"/>
+<line x1="80" y1="60" x2="80" y2="420" stroke="#333" stroke-width="1.5"/>
+<line x1="76" y1="420.0" x2="870" y2="420.0" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="424.0" text-anchor="end" font-family="sans-serif" font-size="13">0</text>
+<line x1="76" y1="352.20338983050846" x2="870" y2="352.20338983050846" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="356.20338983050846" text-anchor="end" font-family="sans-serif" font-size="13">15</text>
+<line x1="76" y1="284.4067796610169" x2="870" y2="284.4067796610169" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="288.4067796610169" text-anchor="end" font-family="sans-serif" font-size="13">30</text>
+<line x1="76" y1="216.61016949152543" x2="870" y2="216.61016949152543" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="220.61016949152543" text-anchor="end" font-family="sans-serif" font-size="13">45</text>
+<line x1="76" y1="148.81355932203388" x2="870" y2="148.81355932203388" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="152.81355932203388" text-anchor="end" font-family="sans-serif" font-size="13">60</text>
+<line x1="76" y1="81.0169491525424" x2="870" y2="81.0169491525424" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="85.0169491525424" text-anchor="end" font-family="sans-serif" font-size="13">75</text>
+<text x="159.0" y="444" text-anchor="middle" font-family="sans-serif" font-size="13">ECB</text>
+<rect x="105.28" y="347.86" width="50.56" height="72.14" fill="#2f6fb0"/>
+<text x="130.56" y="342.864406779661" text-anchor="middle" font-family="sans-serif" font-size="13">16.0</text>
+<rect x="155.84" y="420.00" width="50.56" height="0.00" fill="#d9822b"/>
+<text x="181.12" y="415.0" text-anchor="middle" font-family="sans-serif" font-size="13">0.0</text>
+<text x="317.0" y="444" text-anchor="middle" font-family="sans-serif" font-size="13">CBC</text>
+<rect x="263.28" y="343.30" width="50.56" height="76.70" fill="#2f6fb0"/>
+<text x="288.55999999999995" y="338.2994350282486" text-anchor="middle" font-family="sans-serif" font-size="13">17.0</text>
+<rect x="313.84" y="415.48" width="50.56" height="4.52" fill="#d9822b"/>
+<text x="339.12" y="410.48022598870057" text-anchor="middle" font-family="sans-serif" font-size="13">1.0</text>
+<text x="475.0" y="444" text-anchor="middle" font-family="sans-serif" font-size="13">CFB</text>
+<rect x="421.28" y="343.44" width="50.56" height="76.56" fill="#2f6fb0"/>
+<text x="446.55999999999995" y="338.43502824858757" text-anchor="middle" font-family="sans-serif" font-size="13">16.9</text>
+<rect x="471.84" y="347.95" width="50.56" height="72.05" fill="#d9822b"/>
+<text x="497.12" y="342.954802259887" text-anchor="middle" font-family="sans-serif" font-size="13">15.9</text>
+<text x="633.0" y="444" text-anchor="middle" font-family="sans-serif" font-size="13">OFB</text>
+<rect x="579.28" y="415.48" width="50.56" height="4.52" fill="#2f6fb0"/>
+<text x="604.56" y="410.48022598870057" text-anchor="middle" font-family="sans-serif" font-size="13">1.0</text>
+<rect x="629.84" y="60.18" width="50.56" height="359.82" fill="#d9822b"/>
+<text x="655.1199999999999" y="55.180790960451986" text-anchor="middle" font-family="sans-serif" font-size="13">79.6</text>
+<text x="791.0" y="444" text-anchor="middle" font-family="sans-serif" font-size="13">CTR</text>
+<rect x="737.28" y="415.48" width="50.56" height="4.52" fill="#2f6fb0"/>
+<text x="762.56" y="410.48022598870057" text-anchor="middle" font-family="sans-serif" font-size="13">1.0</text>
+<rect x="787.84" y="60.00" width="50.56" height="360.00" fill="#d9822b"/>
+<text x="813.1199999999999" y="55.0" text-anchor="middle" font-family="sans-serif" font-size="13">79.7</text>
+<rect x="700" y="57" width="12" height="12" fill="#2f6fb0"/>
+<text x="718" y="68" text-anchor="start" font-family="sans-serif" font-size="13">ciphertext</text>
+<rect x="700" y="77" width="12" height="12" fill="#d9822b"/>
+<text x="718" y="88" text-anchor="start" font-family="sans-serif" font-size="13">iv</text>
+<text x="475.0" y="488" text-anchor="middle" font-family="sans-serif" font-size="13">Mode</text>
+<text x="20" y="240.0" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(-90 20 240.0)">Differing bytes</text>
+</svg>

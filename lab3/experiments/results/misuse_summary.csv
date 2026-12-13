@@ -1,0 +1,14 @@
+experiment,metric,value
+run,seed,3557280755669270529
+run,key_hex,d49edafa6a743a01547ff60dba120f60
+run,iv_hex,9269315ababaec0661e8b21944e958e3
+ecb_repeated_blocks,distinct_ecb_ciphertext_blocks,1
+ecb_repeated_blocks,distinct_cbc_ciphertext_blocks,4
+iv_reuse_ctr,recovered_bytes,64/64
+iv_reuse_ofb,recovered_bytes,64/64
+controlled_ctr,target_bytes_matched,8/8
+controlled_ctr,ciphertext_bytes_changed,8
+controlled_cbc_iv,target_block_matched,16/16
+controlled_cbc_iv,ciphertext_bytes_changed,0
+controlled_ctr,observed_match,1
+controlled_cbc_iv,observed_match,1

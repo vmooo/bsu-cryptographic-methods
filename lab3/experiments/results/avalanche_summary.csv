@@ -1,0 +1,3 @@
+experiment,seed,trials,mean,stddev,min,max,mean_fraction,ideal_stddev,fraction_56_72,fraction_48_80
+avalanche_plaintext,11936158592857538561,1000,64.1360,5.6242,43,83,0.5011,5.6569,0.8680,0.9960
+avalanche_key,11936158592857538562,1000,63.9380,5.7190,45,81,0.4995,5.6569,0.8580,0.9960

@@ -1,0 +1,11 @@
+mode,error_source,seed,trials,mean_differing_bytes,min,max,mean_affected_blocks,note
+ECB,ciphertext,16677005342013390849,100,15.9600,15,16,1.0000,random keys and messages
+ECB,iv,-,0,0.0000,0,0,0.0000,IV is not used by ECB
+CBC,ciphertext,16677005342013390851,100,16.9700,16,17,2.0000,random keys and messages
+CBC,iv,16677005342013390852,100,1.0000,1,1,1.0000,random keys and messages
+CFB,ciphertext,16677005342013390853,100,16.9400,16,17,2.0000,random keys and messages
+CFB,iv,16677005342013390854,100,15.9400,15,16,1.0000,random keys and messages
+OFB,ciphertext,16677005342013390855,100,1.0000,1,1,1.0000,random keys and messages
+OFB,iv,16677005342013390856,100,79.6100,77,80,5.0000,random keys and messages
+CTR,ciphertext,16677005342013390857,100,1.0000,1,1,1.0000,random keys and messages
+CTR,iv,16677005342013390858,100,79.6500,78,80,5.0000,random keys and messages

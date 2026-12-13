@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="550.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold">Representative error propagation per plaintext block</text>
+<line x1="80" y1="430" x2="1070" y2="430" stroke="#333" stroke-width="1.5"/>
+<line x1="80" y1="60" x2="80" y2="430" stroke="#333" stroke-width="1.5"/>
+<line x1="76" y1="430.0" x2="1070" y2="430.0" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="434.0" text-anchor="end" font-family="sans-serif" font-size="13">0</text>
+<line x1="76" y1="357.0422535211268" x2="1070" y2="357.0422535211268" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="361.0422535211268" text-anchor="end" font-family="sans-serif" font-size="13">14</text>
+<line x1="76" y1="284.08450704225356" x2="1070" y2="284.08450704225356" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="288.08450704225356" text-anchor="end" font-family="sans-serif" font-size="13">28</text>
+<line x1="76" y1="211.1267605633803" x2="1070" y2="211.1267605633803" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="215.1267605633803" text-anchor="end" font-family="sans-serif" font-size="13">42</text>
+<line x1="76" y1="138.16901408450707" x2="1070" y2="138.16901408450707" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="142.16901408450707" text-anchor="end" font-family="sans-serif" font-size="13">56</text>
+<line x1="76" y1="65.2112676056338" x2="1070" y2="65.2112676056338" stroke="#e2e2e2" stroke-width="1"/>
+<text x="72" y="69.2112676056338" text-anchor="end" font-family="sans-serif" font-size="13">70</text>
+<text x="135.0" y="448" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(25 135.0 448)">ECB / ciphertext</text>
+<rect x="91.00" y="430.00" width="14.96" height="0.00" fill="#2f6fb0"/>
+<rect x="108.60" y="80.85" width="14.96" height="349.15" fill="#d9822b"/>
+<rect x="126.20" y="430.00" width="14.96" height="0.00" fill="#3f9a4d"/>
+<rect x="143.80" y="430.00" width="14.96" height="0.00" fill="#b03a48"/>
+<rect x="161.40" y="430.00" width="14.96" height="0.00" fill="#7a5aa6"/>
+<text x="245.0" y="448" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(25 245.0 448)">CBC / ciphertext</text>
+<rect x="201.00" y="430.00" width="14.96" height="0.00" fill="#2f6fb0"/>
+<rect x="218.60" y="122.54" width="14.96" height="307.46" fill="#d9822b"/>
+<rect x="236.20" y="424.79" width="14.96" height="5.21" fill="#3f9a4d"/>
+<rect x="253.80" y="430.00" width="14.96" height="0.00" fill="#b03a48"/>
+<rect x="271.40" y="430.00" width="14.96" height="0.00" fill="#7a5aa6"/>
+<text x="355.0" y="448" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(25 355.0 448)">CBC / iv</text>
+<rect x="311.00" y="424.79" width="14.96" height="5.21" fill="#2f6fb0"/>
+<rect x="328.60" y="430.00" width="14.96" height="0.00" fill="#d9822b"/>
+<rect x="346.20" y="430.00" width="14.96" height="0.00" fill="#3f9a4d"/>
+<rect x="363.80" y="430.00" width="14.96" height="0.00" fill="#b03a48"/>
+<rect x="381.40" y="430.00" width="14.96" height="0.00" fill="#7a5aa6"/>
+<text x="465.0" y="448" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(25 465.0 448)">CFB / ciphertext</text>
+<rect x="421.00" y="430.00" width="14.96" height="0.00" fill="#2f6fb0"/>
+<rect x="438.60" y="424.79" width="14.96" height="5.21" fill="#d9822b"/>
+<rect x="456.20" y="106.90" width="14.96" height="323.10" fill="#3f9a4d"/>
+<rect x="473.80" y="430.00" width="14.96" height="0.00" fill="#b03a48"/>
+<rect x="491.40" y="430.00" width="14.96" height="0.00" fill="#7a5aa6"/>
+<text x="575.0" y="448" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(25 575.0 448)">CFB / iv</text>
+<rect x="531.00" y="96.48" width="14.96" height="333.52" fill="#2f6fb0"/>
+<rect x="548.60" y="430.00" width="14.96" height="0.00" fill="#d9822b"/>
+<rect x="566.20" y="430.00" width="14.96" height="0.00" fill="#3f9a4d"/>
+<rect x="583.80" y="430.00" width="14.96" height="0.00" fill="#b03a48"/>
+<rect x="601.40" y="430.00" width="14.96" height="0.00" fill="#7a5aa6"/>
+<text x="685.0" y="448" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(25 685.0 448)">OFB / ciphertext</text>
+<rect x="641.00" y="430.00" width="14.96" height="0.00" fill="#2f6fb0"/>
+<rect x="658.60" y="424.79" width="14.96" height="5.21" fill="#d9822b"/>
+<rect x="676.20" y="430.00" width="14.96" height="0.00" fill="#3f9a4d"/>
+<rect x="693.80" y="430.00" width="14.96" height="0.00" fill="#b03a48"/>
+<rect x="711.40" y="430.00" width="14.96" height="0.00" fill="#7a5aa6"/>
+<text x="795.0" y="448" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(25 795.0 448)">OFB / iv</text>
+<rect x="751.00" y="96.48" width="14.96" height="333.52" fill="#2f6fb0"/>
+<rect x="768.60" y="60.00" width="14.96" height="370.00" fill="#d9822b"/>
+<rect x="786.20" y="80.85" width="14.96" height="349.15" fill="#3f9a4d"/>
+<rect x="803.80" y="70.42" width="14.96" height="359.58" fill="#b03a48"/>
+<rect x="821.40" y="153.80" width="14.96" height="276.20" fill="#7a5aa6"/>
+<text x="905.0" y="448" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(25 905.0 448)">CTR / ciphertext</text>
+<rect x="861.00" y="430.00" width="14.96" height="0.00" fill="#2f6fb0"/>
+<rect x="878.60" y="424.79" width="14.96" height="5.21" fill="#d9822b"/>
+<rect x="896.20" y="430.00" width="14.96" height="0.00" fill="#3f9a4d"/>
+<rect x="913.80" y="430.00" width="14.96" height="0.00" fill="#b03a48"/>
+<rect x="931.40" y="430.00" width="14.96" height="0.00" fill="#7a5aa6"/>
+<text x="1015.0" y="448" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(25 1015.0 448)">CTR / iv</text>
+<rect x="971.00" y="112.11" width="14.96" height="317.89" fill="#2f6fb0"/>
+<rect x="988.60" y="127.75" width="14.96" height="302.25" fill="#d9822b"/>
+<rect x="1006.20" y="127.75" width="14.96" height="302.25" fill="#3f9a4d"/>
+<rect x="1023.80" y="132.96" width="14.96" height="297.04" fill="#b03a48"/>
+<rect x="1041.40" y="80.85" width="14.96" height="349.15" fill="#7a5aa6"/>
+<rect x="830" y="57" width="12" height="12" fill="#2f6fb0"/>
+<text x="848" y="68" text-anchor="start" font-family="sans-serif" font-size="13">block 0</text>
+<rect x="830" y="77" width="12" height="12" fill="#d9822b"/>
+<text x="848" y="88" text-anchor="start" font-family="sans-serif" font-size="13">block 1</text>
+<rect x="830" y="97" width="12" height="12" fill="#3f9a4d"/>
+<text x="848" y="108" text-anchor="start" font-family="sans-serif" font-size="13">block 2</text>
+<rect x="830" y="117" width="12" height="12" fill="#b03a48"/>
+<text x="848" y="128" text-anchor="start" font-family="sans-serif" font-size="13">block 3</text>
+<rect x="830" y="137" width="12" height="12" fill="#7a5aa6"/>
+<text x="848" y="148" text-anchor="start" font-family="sans-serif" font-size="13">block 4</text>
+<text x="575.0" y="510" text-anchor="middle" font-family="sans-serif" font-size="13">Mode / error source (ciphertext bit 139, IV bit 42)</text>
+<text x="20" y="245.0" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(-90 20 245.0)">Hamming distance (bits)</text>
+</svg>

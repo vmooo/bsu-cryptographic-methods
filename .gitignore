@@ -10,6 +10,10 @@ compile_commands.json
 CTestTestfile.cmake
 _deps
 CMakeUserPresets.json
+lab1/build/
+lab2/build/
+lab3/build/
+lab*/build-*/
 
 ## Core latex/pdflatex auxiliary files:
 *.aux
